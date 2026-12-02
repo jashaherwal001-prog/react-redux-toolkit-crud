@@ -1,19 +1,78 @@
-# React + Vite
+# React Redux Toolkit CRUD Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based CRUD application that demonstrates state management and asynchronous API operations using Redux Toolkit and `createAsyncThunk`. The application uses Bootstrap for its navigation bar and basic UI styling.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Create new records
+- Fetch and display records from an API
+- Update existing records
+- Delete records
+- Centralized state management using Redux Toolkit
+- Asynchronous API handling using `createAsyncThunk`
+- Loading and error state management
+- Responsive navigation bar using Bootstrap
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React.js
+- Redux Toolkit
+- React Redux
+- JavaScript (ES6+)
+- Bootstrap
+- REST API
+- HTML5
+- CSS3
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## 📚 Concepts Implemented
 
-## Expanding the ESLint configuration
+- `configureStore`
+- `createSlice`
+- `createAsyncThunk`
+- `useSelector`
+- `useDispatch`
+- Async API operations
+- Redux state management
+- CRUD operations
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💻 Installation & Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd react-redux-toolkit-crud
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL provided by Vite in your browser.
+
+## 🎯 Project Purpose
+
+This project was developed to practice Redux Toolkit, asynchronous API calls, centralized state management, and CRUD functionality in React.
+
+## 👨‍💻 Author
+
+**Jash Aherwal**
+
+GitHub: [@jashaherwal001-prog](https://github.com/jashaherwal001-prog)
+
+---
+
+⭐ Thanks for visiting this repository!
